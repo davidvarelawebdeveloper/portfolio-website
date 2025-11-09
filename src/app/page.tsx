@@ -1,101 +1,170 @@
+"use client";
+
+import { motion } from "framer-motion";
+import Link from "next/link";
 import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="list-inside list-decimal text-sm text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
-          <li className="mb-2">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] px-1 py-0.5 rounded font-semibold">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+    <main className="flex flex-col items-center justify-center min-h-screen text-foreground px-4 sm:px-6 md:px-8 lg:px-12">
+      {/* Top Section */}
+      <section className="w-full max-w-4xl text-center pt-30 pb-20">
+        <motion.h1
+          className="text-5xl font-bold tracking-wide text-white"
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1 }}
+        >
+          Hi, I&apos;m <span className="text-blue-400">David Varela</span>
+        </motion.h1>
+        <motion.p
+          className="mt-4 text-lg text-gray-300"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, delay: 0.3 }}
+        >
+          I am a <span className="font-semibold" style={{ color: "#FEDB02" }}>Lead Frontend Engineer</span> at{" "}
+          <span className="font-bold" style={{ color: "#fedb02" }}>Dr</span>{" "}
+          <span className="font-bold" style={{ color: "#fedb02" }}>Martens</span>, 
+          specialising in <span className="font-semibold">building modern, scalable web applications</span> and leading high performing engineering teams. My focus is now on expanding my expertise in{" "}
+          <span className="font-semibold">technical leadership, team growth, and engineering strategy</span>{" "}
+          as I transition into an <span className="font-semibold">Engineering Manager</span> role.  
+          <br /><br />
+          This React portfolio highlights my <span className="font-semibold">technical journey, leadership approach,</span> and contributions to fostering innovation, mentoring developers, and improving engineering processes 
+          to drive impactful results.
+        </motion.p>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+
+        <motion.div
+          className="mt-6"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, delay: 0.5 }}
+        >
+          <Link href="/contact">
+            <button className="px-6 py-3 bg-blue-500 hover:bg-blue-600 text-white font-bold rounded-lg shadow-md transition" aria-label="Contact David Varela">
+              Contact Me
+            </button>
+          </Link>
+        </motion.div>
+
+      </section>
+
+      {/* Portfolio Preview section */}
+      <section className="w-full max-w-4xl" aria-labelledby="work-experience-heading">
+        <h2 id="work-experience-heading" className="text-3xl font-bold text-center text-white">Work Experience</h2>
+        <p className="text-gray-400 text-center mt-2">A snapshot of my career journey and projects.</p>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+          <motion.div
+            className="bg-gray-800 p-6 rounded-lg shadow-lg hover:scale-105 transition flex flex-col items-center text-center"
+            whileHover={{ scale: 1.05 }}
+            role="region"
+            aria-labelledby="dr-martens-title"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
+            <Image 
+              src="/assets/drm-logo-mobile.svg" 
+              alt="Dr. Martens Logo" 
+              width={96}
+              height={40}
+              className="w-24 h-auto mb-4" 
             />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:min-w-44"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            <h3 id="dr-martens-title" className="text-xl font-semibold text-no-theme">Lead Frontend Engineer</h3>
+            <p className="text-lg font-bold" style={{ color: "#FEDB02" }}>Dr. Martens</p>
+            <p className="text-gray-400 mt-1 text-sm">2023 - Present</p>
+            <p className="text-gray-400 mt-2 text-sm">
+              Progressed from <span className="font-semibold" style={{ color: "#FEDB02" }}>Senior</span> to <span className="font-semibold" style={{ color: "#FEDB02" }}>Lead Frontend Engineer</span>,
+              driving technical innovation and team growth.
+            </p>
+
+            <ul className="mt-3 text-sm text-gray-400 text-left">
+              <li>✅ Mentored junior developers, boosting team efficiency.</li>
+              <li>✅ Led key projects: global header revamp, rebrand, React migration.</li>
+              <li>✅ Improved Core Web Vitals & accessibility.</li>
+            </ul>
+
+            <ul className="mt-3 text-sm text-gray-400 text-left">
+              <li>🚀 Managed & upskilled frontend team, fostering innovation.</li>
+              <li>🚀 Led the Frontend Guild, Dev Days, and process improvements.</li>
+              <li>🚀 Spearheaded full website revamp, React transition, and team growth.</li>
+            </ul>
+          </motion.div>
+
+          <motion.div
+            className="bg-gray-800 p-6 rounded-lg shadow-lg hover:scale-105 transition flex flex-col items-center text-center"
+            whileHover={{ scale: 1.05 }}
+            role="region"
+            aria-labelledby="tjx-title"
           >
-            Read our docs
-          </a>
+            <Image 
+              src="/assets/tjx-logo-mobile.svg" 
+              alt="TJX Europe Logo" 
+              width={128}
+              height={40}
+              className="w-32 h-auto mb-4" 
+            />
+            <h3 id="tjx-title" className="text-xl font-semibold text-no-theme">Senior Frontend Engineer</h3>
+            <p className="text-lg font-bold" style={{ color: "#9C1C26" }}>TJX Europe</p>
+            <p className="text-gray-400 mt-1 text-sm">2021 - 2023</p>
+            <p className="text-gray-400 mt-2 text-sm">
+              Developed scalable Vue.js applications and drove frontend improvements.
+            </p>
+
+            <ul className="mt-3 text-sm text-gray-400 text-left">
+              <li>✅ Built Vue.js applications, adding **German locale** for internationalisation.</li>
+              <li>✅ Migrated from jQuery, developing reusable components to improve efficiency.</li>
+              <li>✅ Led code refactoring, **spike investigations**, and performance enhancements.</li>
+              <li>✅ Mentored junior developers, **ran guild sessions**, and improved code quality.</li>
+              <li>✅ Worked with backend teams to **optimise API integrations and data flow**.</li>
+            </ul>
+          </motion.div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+
+        <div className="text-center mt-4">
+          <Link 
+            href="/work-experience" 
+            className="inline-block px-4 py-2 bg-gray-700 hover:bg-gray-600 text-white font-bold rounded-lg shadow-md transition"
+            aria-label="Learn more about my work experience"
+          >
+            View more
+          </Link>
+        </div>
+      </section>
+
+      {/* Skills section */}
+      <section className="w-full max-w-4xl py-16" aria-labelledby="skills-heading">
+      <h2 id="skills-heading" className="text-3xl font-bold text-center text-white">Skills</h2>
+      <p className="text-gray-400 text-center mt-2">A fun mix of technical & leadership skills.</p>
+
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mt-6">
+        {[
+          "Leadership",
+          "React, Vue.js & JavaScript",
+          "Technical Strategy",
+          "Project Management",
+          "Team Building & Mentorship",
+          "Strong Communication",
+          "Collaboration & Stakeholder Management",
+          "QA & Performance Optimisation",
+          "Architectural Decision-Making",
+          "Expertise in UI/UX",
+          "Agile Methodologies",
+          "Problem Solving",
+        ].map((skill, index) => (
+          <motion.div
+            key={index}
+            className="bg-gray-800 p-3 rounded-lg shadow-md text-center text-white font-semibold text-sm transition-all transform hover:scale-110 hover:bg-white hover:text-gray-900 focus:outline-none focus:ring-4 focus:ring-white"
+            whileTap={{ scale: 0.95 }}
+            transition={{ type: "spring", stiffness: 200, damping: 10 }}
+            tabIndex={0}
+            role="button"
+            aria-label={`Skill: ${skill}`}
+          >
+            {skill}
+          </motion.div>
+        ))}
+      </div>
+      </section>
+    </main>
   );
 }
