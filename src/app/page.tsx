@@ -23,17 +23,16 @@ export default function Home() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.3 }}
         >
-          I am a <span className="font-semibold" style={{ color: "#FEDB02" }}>Lead Frontend Engineer</span> at{" "}
-          <span className="font-bold" style={{ color: "#fedb02" }}>Dr</span>{" "}
-          <span className="font-bold" style={{ color: "#fedb02" }}>Martens</span>, 
-          specialising in <span className="font-semibold">building modern, scalable web applications</span> and leading high performing engineering teams. My focus is now on expanding my expertise in{" "}
-          <span className="font-semibold">technical leadership, team growth, and engineering strategy</span>{" "}
-          as I transition into an <span className="font-semibold">Engineering Manager</span> role.  
+          I’m a <span className="font-semibold" style={{ color: "#51a2ff" }}>Technology Lead</span> at{" "}
+          <span className="font-bold" style={{ color: "#51a2ff" }}>Merlin Entertainments</span>, shaping the technology vision behind{" "}
+          <span className="font-semibold">140+ global attraction and accommodation websites</span>. I help lead the evolution of our{" "}
+          <span className="font-semibold">booking platforms and Single Web Platform (SWP)</span>, ensuring they are{" "}
+          <span className="font-semibold">scalable, high-performing, and commercially impactful</span>.
           <br /><br />
-          This React portfolio highlights my <span className="font-semibold">technical journey, leadership approach,</span> and contributions to fostering innovation, mentoring developers, and improving engineering processes 
-          to drive impactful results.
+          With a background in <span className="font-semibold">frontend engineering, ecommerce architecture, and digital platforms</span>, I work across strategy and delivery{" "}
+          <span className="font-semibold">leading teams, setting engineering standards, and aligning technology with business goals</span>. I’m passionate about{" "}
+          <span className="font-semibold">building platforms that scale, empowering engineers, and creating seamless digital guest experiences</span>.
         </motion.p>
-
 
         <motion.div
           className="mt-6"
@@ -60,6 +59,41 @@ export default function Home() {
             className="bg-gray-800 p-6 rounded-lg shadow-lg hover:scale-105 transition flex flex-col items-center text-center"
             whileHover={{ scale: 1.05 }}
             role="region"
+            aria-labelledby="merlin-title"
+          >
+            {/* White logo on dark card */}
+            <Image
+              src="/assets/logo-white.webp"
+              alt="Merlin Entertainments logo"
+              width={70}
+              height={30}
+              className="mb-4"
+              priority
+            />
+
+            <h3 id="merlin-title" className="text-xl font-semibold text-no-theme">
+              Technology Lead
+            </h3>
+
+            <p className="text-lg font-bold text-blue-400">Merlin Entertainments</p>
+            <p className="text-gray-400 mt-1 text-sm">2025 — Present</p>
+
+            <p className="text-gray-400 mt-2 text-sm">
+              Leading technology strategy and engineering standards across 140+ global attraction & accommodation sites.
+            </p>
+
+            <ul className="mt-3 text-sm text-gray-400 text-left space-y-1">
+              <li>✅ Owns booking platforms and our Single Web Platform (SWP) for scalable, consistent delivery.</li>
+              <li>✅ Sets FE/BE standards, code quality, CI/CD and observability practices.</li>
+              <li>✅ Partners with product & SEO to drive KPIs through experimentation and performance improvements.</li>
+              <li>✅ Mentors engineers and leads cross-functional squads to ship measurable outcomes.</li>
+            </ul>
+          </motion.div>
+
+          <motion.div
+            className="bg-gray-800 p-6 rounded-lg shadow-lg hover:scale-105 transition flex flex-col items-center text-center"
+            whileHover={{ scale: 1.05 }}
+            role="region"
             aria-labelledby="dr-martens-title"
           >
             <Image 
@@ -71,7 +105,7 @@ export default function Home() {
             />
             <h3 id="dr-martens-title" className="text-xl font-semibold text-no-theme">Lead Frontend Engineer</h3>
             <p className="text-lg font-bold" style={{ color: "#FEDB02" }}>Dr. Martens</p>
-            <p className="text-gray-400 mt-1 text-sm">2023 - Present</p>
+            <p className="text-gray-400 mt-1 text-sm">2023 - 2025</p>
             <p className="text-gray-400 mt-2 text-sm">
               Progressed from <span className="font-semibold" style={{ color: "#FEDB02" }}>Senior</span> to <span className="font-semibold" style={{ color: "#FEDB02" }}>Lead Frontend Engineer</span>,
               driving technical innovation and team growth.
@@ -90,34 +124,6 @@ export default function Home() {
             </ul>
           </motion.div>
 
-          <motion.div
-            className="bg-gray-800 p-6 rounded-lg shadow-lg hover:scale-105 transition flex flex-col items-center text-center"
-            whileHover={{ scale: 1.05 }}
-            role="region"
-            aria-labelledby="tjx-title"
-          >
-            <Image 
-              src="/assets/tjx-logo-mobile.svg" 
-              alt="TJX Europe Logo" 
-              width={128}
-              height={40}
-              className="w-32 h-auto mb-4" 
-            />
-            <h3 id="tjx-title" className="text-xl font-semibold text-no-theme">Senior Frontend Engineer</h3>
-            <p className="text-lg font-bold" style={{ color: "#9C1C26" }}>TJX Europe</p>
-            <p className="text-gray-400 mt-1 text-sm">2021 - 2023</p>
-            <p className="text-gray-400 mt-2 text-sm">
-              Developed scalable Vue.js applications and drove frontend improvements.
-            </p>
-
-            <ul className="mt-3 text-sm text-gray-400 text-left">
-              <li>✅ Built Vue.js applications, adding **German locale** for internationalisation.</li>
-              <li>✅ Migrated from jQuery, developing reusable components to improve efficiency.</li>
-              <li>✅ Led code refactoring, **spike investigations**, and performance enhancements.</li>
-              <li>✅ Mentored junior developers, **ran guild sessions**, and improved code quality.</li>
-              <li>✅ Worked with backend teams to **optimise API integrations and data flow**.</li>
-            </ul>
-          </motion.div>
         </div>
 
         <div className="text-center mt-4">

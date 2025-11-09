@@ -14,9 +14,26 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const experience = [
   {
+  title: "Technology Lead",
+  company: "Merlin Entertainments",
+  years: "2025 - Present",
+  color: "#4A90E2", // Merlin Blue
+  details: [
+    "Leading technology strategy across 140+ global attraction and accommodation websites, ensuring scalability, consistency, and commercial impact.",
+    "Driving a 4-month proof of concept (POC) to increase revenue and conversion by forming a dedicated agile squad focused on rapid delivery, experiment-led improvements, and data-driven decision making.",
+    "Defining engineering standards and best practices for frontend, backend, and platform development across Merlin’s digital ecosystem.",
+    "Implementing observability and performance monitoring by spearheading Datadog adoption across booking platforms, running workshops, and aligning teams on logging, metrics, tracing, and alerting.",
+    "Improving booking platforms for short-stay hotels and attractions by optimising APIs, enhancing system architecture, and preparing for future integration into mobile platforms such as Attractions.io.",
+    "Collaborating with product, engineering, SEO, and commercial teams to align delivery with KPIs, ensuring technical delivery directly contributes to revenue, stability, and guest experience.",
+    "Creating documentation and architectural mapping to identify bottlenecks, streamline delivery processes, and inform future technical roadmaps.",
+    "Championing clean code, accessibility, performance optimisation, modular architecture, and sustainable scaling across all development teams."
+  ],
+},
+
+  {
     title: "Lead Frontend Engineer",
     company: "Dr. Martens",
-    years: "2024 - Present",
+    years: "2024 - 2025", // changed from Present
     color: "#FEDB02",
     details: [
       "Managed a team of frontend developers, fostering a culture of collaboration, innovation, and continuous learning.",
@@ -126,6 +143,13 @@ const experience = [
 ];
 
 const recommendations = [
+  {
+    name: "Helena Knightley",
+    title: "Leader | Technology Product Ownership | Commercial Strategy | Ecommerce | DTC Innovation",
+    company: "Dr Martens",
+    recommendation:
+      "David is a joy to work with his willingness to help, his exceptional problem solving and determination as well as a calm unflappability when under pressure. David was a an excellent mentor and leader to those around him and helping others was when he shone brightest. David was always positive and smiling and brought an energy into the office that was infectious. He is greatly missed at DMs and will be an asset wherever he goes next.",
+  },
   {
     name: "Ivaylo Stoichkov",
     title: "Engineering Manager",
